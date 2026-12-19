@@ -1,5 +1,7 @@
 # Crushz
 
+![Crushz](docs/screenshots/crushz.png)
+
 A four-module crusher for Akai MPC standalones, recreating the panel, behaviour and factory patches of a much-loved free
 distortion plugin of the 2000s (CamelCrusher). A GreasyCratez recreation: our own code and our own drawing, no brand, logo or
 artwork of the original in the plugin, and not connected with its makers.
